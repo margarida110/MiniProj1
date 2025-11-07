@@ -1,0 +1,1 @@
+Abra o ficheiro "index.html" diretamente no seu browser
